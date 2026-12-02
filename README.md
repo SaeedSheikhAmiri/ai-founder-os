@@ -10,6 +10,14 @@
 
 This repository is a library of agent instructions, not a hosted app or autonomous runtime. It does not automatically invoke tools, execute experiments, or publish artifacts.
 
+## Prompt engineering standard
+Complex requests use the CREATE frame and focused requests use RTF. The standard also requires AI suitability screening, explicit evidence and uncertainty handling, responsible data use, iterative refinement, prompt chaining, reverse interaction when needed, and a quality gate before handoff.
+
+- [Prompt engineering standard](docs/prompt-engineering-standard.md)
+- [Prompt brief template](templates/prompt-brief.md)
+- [Prompt quality checklist](evaluations/prompt-quality-checklist.md)
+- [Operating contract](docs/operating-contract.md)
+
 ## Skill catalog
 
 ### Discovery
@@ -21,7 +29,7 @@ This repository is a library of agent instructions, not a hosted app or autonomo
 ### Validation
 - [customer-discovery](skills/customer-discovery/SKILL.md): Learn buyer needs through interviews
 - [market-validation](skills/market-validation/SKILL.md): Test whether a defined market has demand
-- [business-model-designer](skills/business-model-designer/SKILL.md): Design a viable business model
+- [business-model-designer](skills/business-model-designer/SKILL.md): Design and test a viable business model
 - [mvp-experiment-designer](skills/mvp-experiment-designer/SKILL.md): Design low-cost tests before building
 
 ### Product
@@ -57,6 +65,6 @@ This repository is a library of agent instructions, not a hosted app or autonomo
 - [critical-reviewer](skills/critical-reviewer/SKILL.md): Audit artifacts and decisions for weaknesses
 
 ## Quality
-Run `python3 scripts/validate.py` for structural checks. `evaluations/cases.json` contains 30 regression scenarios for manual or agent-based evaluation; behavioral tests have not been executed.
+Run `python3 scripts/validate.py` for structural checks. `evaluations/cases.json` contains 30 regression scenarios for manual or agent-based evaluation. Use `evaluations/prompt-quality-checklist.md` for the prompt-level gate. Behavioral tests have not been executed.
 
 See [operating contract](docs/operating-contract.md), [workflows](docs/workflows.md), and [templates](templates/). Inspired by PMI prompt-engineering concepts, adapted independently for solo founders; not an official PMI product.
