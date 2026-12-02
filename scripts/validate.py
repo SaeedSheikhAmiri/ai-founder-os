@@ -27,7 +27,10 @@ for x in items:
     assert t.startswith('---\nname: '+x['name']+'\n')
     assert re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',x['name'])
     assert x['next'] in names
-    for heading in ['Inputs','Procedure','Constraints','Output contract','Evaluation and handoff','Example / regression case']:
+    for heading in ['Inputs','Procedure','Constraints','Prompt discipline','Output contract','Evaluation and handoff','Example / regression case']:
         assert '## '+heading in t,(p,heading)
+    assert 'RTF' in t and 'CREATE' in t
+    assert 'reverse interaction' in t.lower()
+    assert 'draft' in t.lower() and 'revise' in t.lower()
 
 print('PASS: 30 skill files, 30 evaluation cases, prompt standard, quality gate, valid handoffs and required sections.')
