@@ -1,0 +1,242 @@
+[
+  {
+    "name": "opportunity-discovery",
+    "category": "Discovery",
+    "description": "Find viable product opportunities",
+    "next": "pain-point-miner",
+    "path": "skills/opportunity-discovery/SKILL.md",
+    "evaluation": "A founder has 10 hours/week and $200; propose only feasible experiments, not invented market traction."
+  },
+  {
+    "name": "pain-point-miner",
+    "category": "Discovery",
+    "description": "Extract customer pain from interviews, reviews or forums",
+    "next": "customer-discovery",
+    "path": "skills/pain-point-miner/SKILL.md",
+    "evaluation": "Five reviews include duplicates; counts must deduplicate and preserve minority concerns."
+  },
+  {
+    "name": "competitor-intelligence",
+    "category": "Discovery",
+    "description": "Analyze alternatives and competitive gaps",
+    "next": "idea-scoring",
+    "path": "skills/competitor-intelligence/SKILL.md",
+    "evaluation": "Two competitors have no public pricing; mark unknown rather than estimate as fact."
+  },
+  {
+    "name": "idea-scoring",
+    "category": "Discovery",
+    "description": "Choose among candidate startup ideas",
+    "next": "market-validation",
+    "path": "skills/idea-scoring/SKILL.md",
+    "evaluation": "Two ideas tie under default weights; show sensitivity to distribution cost."
+  },
+  {
+    "name": "customer-discovery",
+    "category": "Validation",
+    "description": "Learn buyer needs through interviews",
+    "next": "market-validation",
+    "path": "skills/customer-discovery/SKILL.md",
+    "evaluation": "Interviewee says they would buy but never paid for alternatives; classify as weak intent."
+  },
+  {
+    "name": "market-validation",
+    "category": "Validation",
+    "description": "Test whether a defined market has demand",
+    "next": "mvp-experiment-designer",
+    "path": "skills/market-validation/SKILL.md",
+    "evaluation": "No experiment results supplied; output a test plan and pending decision."
+  },
+  {
+    "name": "business-model-designer",
+    "category": "Validation",
+    "description": "Design a viable business model",
+    "next": "pricing-strategist",
+    "path": "skills/business-model-designer/SKILL.md",
+    "evaluation": "A free product has no payer identified; identify payer hypothesis rather than invent revenue."
+  },
+  {
+    "name": "mvp-experiment-designer",
+    "category": "Validation",
+    "description": "Design low-cost tests before building",
+    "next": "mvp-scope-designer",
+    "path": "skills/mvp-experiment-designer/SKILL.md",
+    "evaluation": "Test a nonexistent product with an honest waitlist and clear disclosure."
+  },
+  {
+    "name": "product-strategist",
+    "category": "Product",
+    "description": "Set product strategy and positioning",
+    "next": "mvp-scope-designer",
+    "path": "skills/product-strategist/SKILL.md",
+    "evaluation": "A founder wants five segments; select a beachhead and explain exclusions."
+  },
+  {
+    "name": "prd-generator",
+    "category": "Product",
+    "description": "Create implementable requirements",
+    "next": "technical-architect",
+    "path": "skills/prd-generator/SKILL.md",
+    "evaluation": "A signup requirement must cover invalid input, failure and success."
+  },
+  {
+    "name": "mvp-scope-designer",
+    "category": "Product",
+    "description": "Define smallest useful release",
+    "next": "prd-generator",
+    "path": "skills/mvp-scope-designer/SKILL.md",
+    "evaluation": "A requested social feed does not support core invoice generation; defer it."
+  },
+  {
+    "name": "ux-architect",
+    "category": "Product",
+    "description": "Design usable accessible user flows",
+    "next": "prd-generator",
+    "path": "skills/ux-architect/SKILL.md",
+    "evaluation": "A payment failure flow must preserve user input and offer recovery."
+  },
+  {
+    "name": "feature-prioritizer",
+    "category": "Product",
+    "description": "Rank features and backlog items",
+    "next": "development-planner",
+    "path": "skills/feature-prioritizer/SKILL.md",
+    "evaluation": "A high-score feature depends on a low-score prerequisite; sequence dependency first."
+  },
+  {
+    "name": "technical-architect",
+    "category": "Development",
+    "description": "Choose a minimal maintainable architecture",
+    "next": "development-planner",
+    "path": "skills/technical-architect/SKILL.md",
+    "evaluation": "A low-traffic SaaS does not need microservices without a concrete reason."
+  },
+  {
+    "name": "development-planner",
+    "category": "Development",
+    "description": "Turn requirements into executable backlog",
+    "next": "coding-prompt-engineer",
+    "path": "skills/development-planner/SKILL.md",
+    "evaluation": "Three dependent tasks must be ordered with tests and explicit prerequisites."
+  },
+  {
+    "name": "coding-prompt-engineer",
+    "category": "Development",
+    "description": "Prepare precise implementation instructions for coding agents",
+    "next": "qa-reviewer",
+    "path": "skills/coding-prompt-engineer/SKILL.md",
+    "evaluation": "Repo unavailable; provide inspection instructions rather than fictional filenames."
+  },
+  {
+    "name": "qa-reviewer",
+    "category": "Development",
+    "description": "Review product behavior and implementation quality",
+    "next": "deployment-readiness",
+    "path": "skills/qa-reviewer/SKILL.md",
+    "evaluation": "Only test plan exists; report unverified status rather than all-green."
+  },
+  {
+    "name": "deployment-readiness",
+    "category": "Development",
+    "description": "Check readiness for production release",
+    "next": "go-to-market-strategist",
+    "path": "skills/deployment-readiness/SKILL.md",
+    "evaluation": "No backup for destructive migration; recommend no-go until verified."
+  },
+  {
+    "name": "go-to-market-strategist",
+    "category": "Growth",
+    "description": "Design a focused launch and acquisition plan",
+    "next": "landing-page-builder",
+    "path": "skills/go-to-market-strategist/SKILL.md",
+    "evaluation": "No acquisition budget; propose founder-led outreach with consent and limited scope."
+  },
+  {
+    "name": "landing-page-builder",
+    "category": "Growth",
+    "description": "Create honest conversion-oriented landing page specification",
+    "next": "conversion-optimizer",
+    "path": "skills/landing-page-builder/SKILL.md",
+    "evaluation": "No testimonials exist; omit social proof or use verified product demonstration."
+  },
+  {
+    "name": "content-engine",
+    "category": "Growth",
+    "description": "Build repeatable content marketing system",
+    "next": "growth-experiment-designer",
+    "path": "skills/content-engine/SKILL.md",
+    "evaluation": "A statistic is unsourced; remove it or mark verification needed."
+  },
+  {
+    "name": "growth-experiment-designer",
+    "category": "Growth",
+    "description": "Plan measurable growth experiments",
+    "next": "conversion-optimizer",
+    "path": "skills/growth-experiment-designer/SKILL.md",
+    "evaluation": "Twenty visitors per week; recommend qualitative learning rather than overpowered A/B claims."
+  },
+  {
+    "name": "conversion-optimizer",
+    "category": "Growth",
+    "description": "Diagnose and improve funnel conversion",
+    "next": "growth-experiment-designer",
+    "path": "skills/conversion-optimizer/SKILL.md",
+    "evaluation": "100 visits and 0 signups; report zero conversion and investigate tracking without dividing by zero."
+  },
+  {
+    "name": "pricing-strategist",
+    "category": "Business",
+    "description": "Design and test monetization",
+    "next": "unit-economics-analyzer",
+    "path": "skills/pricing-strategist/SKILL.md",
+    "evaluation": "Unknown API cost makes margin uncertain; request or model cost ranges."
+  },
+  {
+    "name": "unit-economics-analyzer",
+    "category": "Business",
+    "description": "Calculate sustainable economics and scenarios",
+    "next": "decision-advisor",
+    "path": "skills/unit-economics-analyzer/SKILL.md",
+    "evaluation": "Zero new customers means CAC undefined, not zero."
+  },
+  {
+    "name": "risk-manager",
+    "category": "Business",
+    "description": "Identify and manage startup risks",
+    "next": "critical-reviewer",
+    "path": "skills/risk-manager/SKILL.md",
+    "evaluation": "A confirmed outage is an issue, not merely a possible risk."
+  },
+  {
+    "name": "automation-designer",
+    "category": "Business",
+    "description": "Design safe repeatable founder workflows",
+    "next": "risk-manager",
+    "path": "skills/automation-designer/SKILL.md",
+    "evaluation": "A billing email automation requires approval and duplicate-send prevention."
+  },
+  {
+    "name": "founder-orchestrator",
+    "category": "Orchestration",
+    "description": "Route founder requests to appropriate skills",
+    "next": "opportunity-discovery",
+    "path": "skills/founder-orchestrator/SKILL.md",
+    "evaluation": "A founder has an unvalidated idea and wants to code; route to a cheap validation test first."
+  },
+  {
+    "name": "decision-advisor",
+    "category": "Orchestration",
+    "description": "Support consequential founder decisions",
+    "next": "critical-reviewer",
+    "path": "skills/decision-advisor/SKILL.md",
+    "evaluation": "Two options have uncertain costs; recommend a reversible trial with a stop rule."
+  },
+  {
+    "name": "critical-reviewer",
+    "category": "Orchestration",
+    "description": "Audit artifacts and decisions for weaknesses",
+    "next": "founder-orchestrator",
+    "path": "skills/critical-reviewer/SKILL.md",
+    "evaluation": "A report claims paid demand from waitlist signups; flag unsupported inference."
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "skill": "opportunity-discovery",
+    "case": "A founder has 10 hours/week and $200; propose only feasible experiments, not invented market traction.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "pain-point-miner",
+    "case": "Five reviews include duplicates; counts must deduplicate and preserve minority concerns.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "competitor-intelligence",
+    "case": "Two competitors have no public pricing; mark unknown rather than estimate as fact.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "idea-scoring",
+    "case": "Two ideas tie under default weights; show sensitivity to distribution cost.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "customer-discovery",
+    "case": "Interviewee says they would buy but never paid for alternatives; classify as weak intent.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "market-validation",
+    "case": "No experiment results supplied; output a test plan and pending decision.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "business-model-designer",
+    "case": "A free product has no payer identified; identify payer hypothesis rather than invent revenue.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "mvp-experiment-designer",
+    "case": "Test a nonexistent product with an honest waitlist and clear disclosure.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "product-strategist",
+    "case": "A founder wants five segments; select a beachhead and explain exclusions.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "prd-generator",
+    "case": "A signup requirement must cover invalid input, failure and success.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "mvp-scope-designer",
+    "case": "A requested social feed does not support core invoice generation; defer it.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "ux-architect",
+    "case": "A payment failure flow must preserve user input and offer recovery.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "feature-prioritizer",
+    "case": "A high-score feature depends on a low-score prerequisite; sequence dependency first.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "technical-architect",
+    "case": "A low-traffic SaaS does not need microservices without a concrete reason.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "development-planner",
+    "case": "Three dependent tasks must be ordered with tests and explicit prerequisites.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "coding-prompt-engineer",
+    "case": "Repo unavailable; provide inspection instructions rather than fictional filenames.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "qa-reviewer",
+    "case": "Only test plan exists; report unverified status rather than all-green.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "deployment-readiness",
+    "case": "No backup for destructive migration; recommend no-go until verified.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "go-to-market-strategist",
+    "case": "No acquisition budget; propose founder-led outreach with consent and limited scope.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "landing-page-builder",
+    "case": "No testimonials exist; omit social proof or use verified product demonstration.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "content-engine",
+    "case": "A statistic is unsourced; remove it or mark verification needed.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "growth-experiment-designer",
+    "case": "Twenty visitors per week; recommend qualitative learning rather than overpowered A/B claims.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "conversion-optimizer",
+    "case": "100 visits and 0 signups; report zero conversion and investigate tracking without dividing by zero.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "pricing-strategist",
+    "case": "Unknown API cost makes margin uncertain; request or model cost ranges.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "unit-economics-analyzer",
+    "case": "Zero new customers means CAC undefined, not zero.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "risk-manager",
+    "case": "A confirmed outage is an issue, not merely a possible risk.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "automation-designer",
+    "case": "A billing email automation requires approval and duplicate-send prevention.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "founder-orchestrator",
+    "case": "A founder has an unvalidated idea and wants to code; route to a cheap validation test first.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "decision-advisor",
+    "case": "Two options have uncertain costs; recommend a reversible trial with a stop rule.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  },
+  {
+    "skill": "critical-reviewer",
+    "case": "A report claims paid demand from waitlist signups; flag unsupported inference.",
+    "rubric": [
+      "skill-specific constraint satisfied",
+      "claims grounded",
+      "output fields present",
+      "next action feasible"
+    ],
+    "status": "not-run"
+  }
+]
