@@ -29,7 +29,7 @@ Complex requests use the CREATE frame and focused requests use RTF. The standard
 ### Validation
 - [customer-discovery](skills/customer-discovery/SKILL.md): Learn buyer needs through interviews
 - [market-validation](skills/market-validation/SKILL.md): Test whether a defined market has demand
-- [business-model-designer](skills/business-model-designer/SKILL.md): Design and test a viable business model
+- [business-model-designer](skills/business-model-designer/SKILL.md): Design a viable business model
 - [mvp-experiment-designer](skills/mvp-experiment-designer/SKILL.md): Design low-cost tests before building
 
 ### Product
